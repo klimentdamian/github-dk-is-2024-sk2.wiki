@@ -20,6 +20,6 @@
 - `git config --global user.name Jméno Příjmení"`
 - `git config --global user.email "váš registrační email do GitHubu"`
 
-### Zrušení indentifikace (pro všechny repa v počítači)
+### Zrušení identifikace (pro všechny repa v počítači)
 - `git config --global --unset user.name`
 - `git config --global --unset user.email`
